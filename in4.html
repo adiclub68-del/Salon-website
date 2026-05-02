@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cutting & Advance Unisex Salon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a0a;
+    color: white;
+}
+
+/* LOGO */
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 42px;
+    color: #f5f5f5;
+}
+.logo span {
+    color: red;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero p {
+    color: #ccc;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e6c200;
+}
+
+.insta-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 22px;
+    border: 1px solid #fff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.insta-btn:hover {
+    background: white;
+    color: black;
+}
+
+/* SECTION */
+.section {
+    padding: 50px 20px;
+}
+
+.section h2 {
+    text-align: center;
+    color: gold;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: #151515;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.price {
+    color: gold;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* INSTAGRAM PREVIEW */
+.instagram-preview {
+    text-align: center;
+}
+
+.insta-frame {
+    width: 100%;
+    max-width: 500px;
+    height: 600px;
+    border: none;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 40px 20px;
+    background: #111;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1 class="logo">Cutting <span>&</span> Advance</h1>
+    <p>Premium Unisex Salon</p>
+
+    <a class="btn" href="https://wa.me/919582409068?text=Hi">Book Appointment</a>
+    <br><br>
+    <a class="insta-btn" href="https://www.instagram.com/cut_and_advance_unisex_salon" target="_blank">
+        View Instagram
+    </a>
+</div>
+
+<!-- MEN -->
+<div class="section">
+    <h2>Men's Services</h2>
+    <div class="grid">
+
+        <div class="card">
+            Haircut + Beard + D-Tan + Shampoo
+            <div class="price">₹400</div>
+        </div>
+
+        <div class="card">
+            Haircut + Shaving + Head Wash + Mask + Clean-Up
+            <div class="price">₹700</div>
+        </div>
+
+        <div class="card">
+            Haircut + Beard + Hair Colour + Facial
+            <div class="price">₹1200</div>
+        </div>
+
+        <div class="card">
+            Full Grooming + Pedicure + Manicure + Massage
+            <div class="price">₹2000</div>
+        </div>
+
+        <div class="card">
+            Hydra Facial + Ozone + Casmara + Full Service
+            <div class="price">₹2500</div>
+        </div>
+
+    </div>
+</div>
+
+<!-- WOMEN -->
+<div class="section">
+    <h2>Women's Services</h2>
+    <div class="grid">
+
+        <div class="card">
+            Facial + Wax + Eyebrows + Lips
+            <div class="price">₹300</div>
+        </div>
+
+        <div class="card">
+            Fruit Facial + Wax + Eyebrows + Lips
+            <div class="price">₹600</div>
+        </div>
+
+        <div class="card">
+            Wax + D-Tan / Bleach + Eyebrows + Lips
+            <div class="price">₹400</div>
+        </div>
+
+        <div class="card">
+            Lotus Cleanup + Wax + Pedicure
+            <div class="price">₹900</div>
+        </div>
+
+        <div class="card">
+            Cleanup + Full Wax + Bleach + D-Tan
+            <div class="price">₹500</div>
+        </div>
+
+        <div class="card">
+            Lotus Facial + Full Care
+            <div class="price">₹1200</div>
+        </div>
+
+    </div>
+</div>
+
+<!-- INSTAGRAM PREVIEW -->
+<div class="section instagram-preview">
+    <h2>Our Instagram</h2>
+
+    <iframe 
+        class="insta-frame"
+        src="https://www.instagram.com/cut_and_advance_unisex_salon/embed">
+    </iframe>
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+    <h2>Contact</h2>
+    <p>📞 9582409068 | 9354529110</p>
+    <p>📍 Shop No. 15/8, Ratiya Marg, Near Royal Sweets, Sangam Vihar, Delhi</p>
+</div>
+
+</body>
+</html>
